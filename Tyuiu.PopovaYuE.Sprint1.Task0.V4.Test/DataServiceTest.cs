@@ -4,7 +4,7 @@ namespace Tyuiu.PopovaYuE.Sprint1.Task0.V4.Test
     public class DataServiceTest
     {
         [SetUp]
-        public void Setup()
+        public void Setup()   
         {
         }
 

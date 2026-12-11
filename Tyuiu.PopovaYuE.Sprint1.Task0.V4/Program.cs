@@ -3,7 +3,7 @@ namespace Tyuiu.PopovaYuE.Sprint1.Task0.V4
 {
     internal class Program
     {
-        static void Main(string[] args)
+        static void Main(string[] args) 
         {
             DataService ds = new DataService();
             Console.Title = "Спринт #1 | Выполнил: Попова.Ю.Э. | ПКТб-26-1";
