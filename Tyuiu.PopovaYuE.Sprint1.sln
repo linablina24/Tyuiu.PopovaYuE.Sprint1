@@ -11,6 +11,11 @@ Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Tyuiu.PopovaYuE.Sprint1.Tas
 EndProject
 Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Tyuiu.PopovaYuE.Sprint1.Task0.V4.Test", "Tyuiu.PopovaYuE.Sprint1.Task0.V4.Test\Tyuiu.PopovaYuE.Sprint1.Task0.V4.Test.csproj", "{5B890272-87EF-4D01-988E-5A32F15FC561}"
 EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "DLL", "DLL", "{EEB5A54E-C147-4761-8587-1319827969A4}"
+	ProjectSection(SolutionItems) = preProject
+		DLL\tyuiu.cources.programming.interfaces.dll = DLL\tyuiu.cources.programming.interfaces.dll
+	EndProjectSection
+EndProject
 Global
 	GlobalSection(SolutionConfigurationPlatforms) = preSolution
 		Debug|Any CPU = Debug|Any CPU
@@ -37,6 +42,7 @@ Global
 		{E82BECA0-81F6-4A50-A77A-06F18E03490C} = {02EA681E-C7D8-13C7-8484-4AC65E1B71E8}
 		{7677D8C3-EFB7-408E-9301-7B8D3B0B6C65} = {02EA681E-C7D8-13C7-8484-4AC65E1B71E8}
 		{5B890272-87EF-4D01-988E-5A32F15FC561} = {02EA681E-C7D8-13C7-8484-4AC65E1B71E8}
+		{EEB5A54E-C147-4761-8587-1319827969A4} = {02EA681E-C7D8-13C7-8484-4AC65E1B71E8}
 	EndGlobalSection
 	GlobalSection(ExtensibilityGlobals) = postSolution
 		SolutionGuid = {E59084D5-77B6-43D8-B28C-C276E7AFF624}
